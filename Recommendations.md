@@ -16,7 +16,7 @@ peanuts/
 |-- module1/
 |   |-- include/
 |   |-- source/
-|   |-- tests/
+|   |-- test/
 |   |  ...
 |   |-- CMakeLists.txt
 |
@@ -86,6 +86,6 @@ After review, pull request can be approved or some corrections can be suggested.
 >
 > `git config merge.ff no`
 >
-> This is required to keep develop brach clean from feature's commits after merging.
+> This is required to keep develop branch clean from feature's commits after merging.
 
 After pull request is approved, feature branch can be merged.
